@@ -1,5 +1,7 @@
 # CMS Dimuon Anomaly Detector
 
+[![CI](https://github.com/Mru1726/cms-dimuon-anomaly-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/Mru1726/cms-dimuon-anomaly-detector/actions/workflows/ci.yml)
+
 A modular Python pipeline that analyzes **475,465 real proton-proton collision events** from the **CERN CMS Detector** (`DoubleMuRun2011A` Open Data), verifies known particle resonances, and compares unsupervised ML anomaly detection models.
 
 ![CMS Dimuon Invariant Mass Spectrum](cms_dimuon_spectrum.png)
